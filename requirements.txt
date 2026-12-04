@@ -1,0 +1,8 @@
+# runtime (versions this was tested with)
+numpy==2.5.5
+numba==0.68.1
+rawpy==0.28.0
+imagecodecs==2026.11.11
+tkinterdnd2==0.7.0
+sv-ttk==2.6.1
+pillow==13.0.0
